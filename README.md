@@ -1,4 +1,16 @@
-# Nanomaterial Image Classification using Deep Learning
+# Nanomaterial Image Classification using Deep Learning and Explainable AI
+
+---
+![Python](https://img.shields.io/badge/Python-3.8+-blue)
+![Framework](https://img.shields.io/badge/Framework-PyTorch-red)
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
+
+---
+
+## Abstract
+
+This project proposes a deep learning-based framework for multi-class nanomaterial image classification using convolutional neural networks. A comparative study between AlexNet and EfficientNet-B0 demonstrates improved performance using compound scaling techniques. Grad-CAM is integrated to enhance interpretability and provide visual explanations for classification decisions. Experimental results show that EfficientNet-B0 achieves superior validation accuracy while maintaining lower validation loss.
 
 ---
 
@@ -79,7 +91,7 @@ A smaller **sample dataset (10 images per class)** is included for quick testing
 
 ### Performance Analysis
 
-* EfficientNet-B0 outperforms AlexNet in both accuracy and loss.
+* EfficientNet-B0 significantly outperforms AlexNet in both validation accuracy and loss, demonstrating superior feature extraction and generalization capability.
 * Lower validation loss indicates better generalization.
 * EfficientNet demonstrates improved feature extraction efficiency.
 
@@ -93,7 +105,7 @@ Grad-CAM (Gradient-weighted Class Activation Mapping) is applied to:
 * Improve transparency of model decisions
 * Increase trust in scientific and research-based applications
 
-Heatmaps highlight the regions that contribute most to classification.
+Heatmaps highlight the regions that contribute most to the model’s classification decisions.
 
 ---
 
@@ -167,7 +179,7 @@ pip install -r requirements.txt
 ## Technologies Used
 
 * Python
-* TensorFlow / PyTorch
+* PyTorch
 * NumPy
 * Matplotlib
 * OpenCV
@@ -197,6 +209,16 @@ This project:
 * Integrate advanced Explainable AI methods
 
 ---
+## Reproducibility
+
+To ensure consistent results:
+
+- Fixed random seed during training
+- Standardized dataset splitting (70/15/15)
+- Identical preprocessing applied across models
+- Validation metrics recorded per epoch
+
+---
 
 ## Authors
 
@@ -210,9 +232,12 @@ This project:
 
 **Baishali Garai**
 
-School of Computer Science and Engineering,
+School of Computer Science and Engineering,  
+RV University,  
+Bangalore, India  
 
-RV University,
+2026
 
-Bangalore, India
+
+
 
