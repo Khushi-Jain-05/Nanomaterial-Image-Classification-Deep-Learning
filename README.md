@@ -201,9 +201,13 @@ This project:
 ## 👩‍💻 Authors
 
 **Khushi Jain**
+
 **Harshitha B**
+
 **Kailas Krsna S**
+
 **Gaurav Amin**
+
 **Baishali Garai**
 
 School of Computer Science and Engineering
