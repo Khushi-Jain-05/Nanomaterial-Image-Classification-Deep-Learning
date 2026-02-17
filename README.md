@@ -71,4 +71,124 @@ Grad-CAM is used to visualize important regions in input images that influence m
 ---
 
 ## 📂 Project Structure
+Nanomaterial-Image-Classification-Deep-Learning/
 
+│
+├── notebooks/
+│ ├── Alex_Net.ipynb
+│ ├── Dataset split(Train, Test, Val).ipynb
+│ ├── Efficient_Net_B0.ipynb
+│ └── GradCam.ipynb
+│
+├── sample_dataset/
+│ ├── Biological/
+│ ├── Fibers + Nanowires/
+│ ├── Films_coated_surfaces + Porous Sponge/
+│ ├── MEMS_devices_and_electrodes/
+│ ├── Particles/
+│ ├── Patterned_surface/
+│ ├── Powder/
+│ └── Tips/
+│
+├── .gitignore
+├── requirements.txt
+└── README.md
+
+## ⚙️ Installation
+
+### 1️⃣ Prerequisites
+
+- Python 3.8 or higher
+- pip
+- Jupyter Notebook
+
+
+
+### 2️⃣ Install Dependencies
+
+Install all required libraries using:
+
+```bash
+pip install -r requirements.txt
+
+---
+
+🚀 How to Run the Project
+
+Open Jupyter Notebook.
+
+Navigate to the notebooks/ folder.
+
+Run notebooks in the following order:
+
+Dataset split(Train, Test, Val).ipynb
+
+Alex_Net.ipynb
+
+Efficient_Net_B0.ipynb
+
+GradCam.ipynb
+
+Compare accuracy and validation results.
+
+Visualize Grad-CAM heatmaps.
+
+---
+
+🛠 Technologies Used
+
+Python
+
+TensorFlow / PyTorch
+
+NumPy
+
+Matplotlib
+
+OpenCV
+
+Scikit-learn
+
+Jupyter Notebook
+
+---
+
+🔬 Research Contribution
+
+This work:
+
+Focuses specifically on nanomaterial image datasets
+
+Compares traditional and efficient CNN architectures
+
+Integrates Explainable AI (Grad-CAM)
+
+Provides experimental validation with performance comparison
+
+---
+
+🚀 Future Scope
+
+Expand dataset with more nanomaterial categories
+
+Apply Vision Transformers (ViT)
+
+Deploy real-time classification system
+
+Develop web/cloud-based interface
+
+Integrate advanced XAI methods
+
+---
+
+👩‍💻 Authors
+
+Khushi Jain
+Harshitha B
+Kailas Krsna S
+Gaurav Amin
+Baishali Garai
+
+School of Computer Science and Engineering
+RV University
+Bangalore, India
