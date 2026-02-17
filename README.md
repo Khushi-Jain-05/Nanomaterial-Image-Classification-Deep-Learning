@@ -94,6 +94,8 @@ Nanomaterial-Image-Classification-Deep-Learning/
 ├── requirements.txt
 └── README.md
 
+---
+
 ## ⚙️ Installation
 
 ### 1️⃣ Prerequisites
@@ -102,14 +104,14 @@ Nanomaterial-Image-Classification-Deep-Learning/
 - pip
 - Jupyter Notebook
 
-
-
 ### 2️⃣ Install Dependencies
 
 Install all required libraries using:
 
 ```bash
 pip install -r requirements.txt
+
+---
 
 ---
 
