@@ -1,8 +1,8 @@
-# 🧪 Nanomaterial Image Classification using Deep Learning
+# Nanomaterial Image Classification using Deep Learning
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project presents an automated deep learning-based system for **nanomaterial image classification**. Two Convolutional Neural Network (CNN) architectures — **AlexNet** and **EfficientNet-B0** — are implemented and comparatively analyzed.
 
@@ -12,7 +12,7 @@ The project aims to contribute to scientific image analysis by improving classif
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 * Automate nanomaterial image classification
 * Compare traditional and modern CNN architectures
@@ -22,14 +22,14 @@ The project aims to contribute to scientific image analysis by improving classif
 
 ---
 
-## 📊 Dataset
+## Dataset
 
-### 📁 Dataset Details
+### Dataset Details
 
 * **Total Images:** 20,876
 * **Number of Classes:** 8
 
-### 🧾 Classes
+### Classes
 
 1. Biological
 2. Fibers + Nanowires
@@ -40,7 +40,7 @@ The project aims to contribute to scientific image analysis by improving classif
 7. Powder
 8. Tips
 
-### 📂 Dataset Split
+### Dataset Split
 
 * **Training:** 70%
 * **Validation:** 15%
@@ -50,9 +50,9 @@ A smaller **sample dataset (10 images per class)** is included for quick testing
 
 ---
 
-## 🧠 Models Implemented
+## Models Implemented
 
-### 1️⃣ AlexNet
+### 1. AlexNet
 
 * Baseline CNN architecture
 * Multiple convolutional layers followed by fully connected layers
@@ -61,7 +61,7 @@ A smaller **sample dataset (10 images per class)** is included for quick testing
 
 ---
 
-### 2️⃣ EfficientNet-B0
+### 2. EfficientNet-B0
 
 * Compound scaling architecture
 * Optimizes depth, width, and resolution
@@ -70,14 +70,14 @@ A smaller **sample dataset (10 images per class)** is included for quick testing
 
 ---
 
-## 📈 Results
+## Results
 
 | Model           | Validation Accuracy | Validation Loss |
 | --------------- | ------------------- | --------------- |
 | AlexNet         | 94.18%              | 0.2886          |
 | EfficientNet-B0 | 97.12%              | 0.1381          |
 
-### 🔎 Performance Analysis
+### Performance Analysis
 
 * EfficientNet-B0 outperforms AlexNet in both accuracy and loss.
 * Lower validation loss indicates better generalization.
@@ -85,7 +85,7 @@ A smaller **sample dataset (10 images per class)** is included for quick testing
 
 ---
 
-## 🔍 Explainable AI – Grad-CAM
+## Explainable AI – Grad-CAM
 
 Grad-CAM (Gradient-weighted Class Activation Mapping) is applied to:
 
@@ -97,7 +97,7 @@ Heatmaps highlight the regions that contribute most to classification.
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 Nanomaterial-Image-Classification-Deep-Learning/
@@ -125,9 +125,9 @@ Nanomaterial-Image-Classification-Deep-Learning/
 
 ---
 
-## ⚙️ Installation
+## Installation
 
-### 1️⃣ Prerequisites
+### 1. Prerequisites
 
 * Python 3.8 or higher
 * pip
@@ -135,7 +135,7 @@ Nanomaterial-Image-Classification-Deep-Learning/
 
 ---
 
-### 2️⃣ Install Dependencies
+### 2. Install Dependencies
 
 Run the following command:
 
@@ -145,7 +145,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 How to Run the Project
+## How to Run the Project
 
 1. Open Jupyter Notebook
 
@@ -164,7 +164,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 
 * Python
 * TensorFlow / PyTorch
@@ -176,7 +176,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🔬 Research Contribution
+## Research Contribution
 
 This project:
 
@@ -188,7 +188,7 @@ This project:
 
 ---
 
-## 🚀 Future Scope
+## Future Scope
 
 * Expand dataset with additional nanomaterial categories
 * Implement Vision Transformers (ViT)
@@ -198,7 +198,7 @@ This project:
 
 ---
 
-## 👩‍💻 Authors
+## Authors
 
 **Khushi Jain**
 
@@ -210,9 +210,9 @@ This project:
 
 **Baishali Garai**
 
-School of Computer Science and Engineering
+School of Computer Science and Engineering,
 
-RV University
+RV University,
 
 Bangalore, India
 
